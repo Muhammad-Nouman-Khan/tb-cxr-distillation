@@ -1,0 +1,13 @@
+probe,condition,subset,n,cv_auc
+8x8 thumbnail,full,Shenzhen+Montgomery,800,0.8271
+8x8 thumbnail,full,Shenzhen only,662,0.859
+8x8 thumbnail,full,Montgomery only,138,0.8097
+8x8 thumbnail,cropped,Shenzhen+Montgomery,800,0.8255
+8x8 thumbnail,cropped,Shenzhen only,662,0.8544
+8x8 thumbnail,cropped,Montgomery only,138,0.764
+outer 8% border only,full,Shenzhen+Montgomery,800,0.7099
+outer 8% border only,full,Shenzhen only,662,0.8279
+outer 8% border only,full,Montgomery only,138,0.5612
+outer 8% border only,cropped,Shenzhen+Montgomery,800,0.7366
+outer 8% border only,cropped,Shenzhen only,662,0.7831
+outer 8% border only,cropped,Montgomery only,138,0.6045

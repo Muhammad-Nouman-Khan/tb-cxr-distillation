@@ -1,0 +1,16 @@
+probe,comparison,n_val,val_auc
+global stats only (no spatial info),tb_vs_sick,1000,0.8748
+global stats only (no spatial info),tb_vs_health,1000,0.9158
+global stats only (no spatial info),"sick_vs_health (CONTROL, no TB)",1600,0.9724
+8x8 thumbnail,tb_vs_sick,1000,0.8882
+8x8 thumbnail,tb_vs_health,1000,0.955
+8x8 thumbnail,"sick_vs_health (CONTROL, no TB)",1600,0.9786
+16x16 thumbnail,tb_vs_sick,1000,0.9169
+16x16 thumbnail,tb_vs_health,1000,0.978
+16x16 thumbnail,"sick_vs_health (CONTROL, no TB)",1600,0.9911
+"8x8 thumbnail, z-normalised",tb_vs_sick,1000,0.8916
+"8x8 thumbnail, z-normalised",tb_vs_health,1000,0.9607
+"8x8 thumbnail, z-normalised","sick_vs_health (CONTROL, no TB)",1600,0.9763
+outer 8% border only (no anatomy),tb_vs_sick,1000,0.874
+outer 8% border only (no anatomy),tb_vs_health,1000,0.9298
+outer 8% border only (no anatomy),"sick_vs_health (CONTROL, no TB)",1600,0.9647

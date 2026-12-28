@@ -1,0 +1,6 @@
+model,params_M,mmacs,gflops,cpu_ms_per_img,dev_ms_per_img,device
+deit_tiny,5.525,1074.7,2.149,12.58,5.59,mps
+mobilenetv3_small,1.519,55.5,0.111,85.78,8.5,mps
+shufflenet_v2_x1_0,1.255,143.9,0.288,33.38,11.14,mps
+efficientnet_lite0,3.372,383.9,0.768,239.01,10.11,mps
+ghostnet_100,3.903,139.9,0.28,55.44,18.65,mps

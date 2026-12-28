@@ -1,0 +1,9 @@
+baseline,model,settings_improved,mean_dAUC,runs_improved,min_cell,max_cell,per_seed_improved_s42,per_seed_improved_s0,per_seed_improved_s7
+A: Phase 3 baseline,ghostnet_100,16/16,0.0174,32/48,0.0142,0.0204,16/16,0/16,16/16
+A: Phase 3 baseline,shufflenet_v2_x1_0,16/16,0.0068,31/48,0.0022,0.0111,15/16,0/16,16/16
+A: Phase 3 baseline,mobilenetv3_small,15/16,0.0054,35/48,-0.0006,0.0121,16/16,13/16,6/16
+A: Phase 3 baseline,efficientnet_lite0,0/16,-0.04,14/48,-0.0719,-0.0112,0/16,14/16,0/16
+B: retrained baseline,ghostnet_100,16/16,0.0161,48/48,0.0129,0.0191,16/16,16/16,16/16
+B: retrained baseline,shufflenet_v2_x1_0,16/16,0.0113,40/48,0.0067,0.0156,15/16,16/16,9/16
+B: retrained baseline,mobilenetv3_small,16/16,0.0061,41/48,0.0001,0.0129,16/16,9/16,16/16
+B: retrained baseline,efficientnet_lite0,2/16,-0.0205,18/48,-0.0523,0.0084,0/16,10/16,8/16

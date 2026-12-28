@@ -1,0 +1,5 @@
+model,cka_teacher_no_kd_mean,cka_teacher_no_kd_std,cka_teacher_kd_mean,cka_teacher_kd_std,d_cka_teacher_mean,d_cka_teacher_std,cka_plain_vs_kd_mean,cka_plain_vs_kd_std
+efficientnet_lite0,0.426,0.031,0.377,0.041,-0.048,0.015,0.889,0.009
+ghostnet_100,0.802,0.038,0.868,0.012,0.066,0.028,0.924,0.019
+mobilenetv3_small,0.782,0.015,0.792,0.038,0.01,0.024,0.93,0.025
+shufflenet_v2_x1_0,0.761,0.026,0.791,0.007,0.029,0.02,0.93,0.05

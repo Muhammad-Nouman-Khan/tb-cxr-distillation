@@ -1,0 +1,4 @@
+model,auc_mean,auc_std,f1_mean,recall_mean,params_M,cpu_ms
+Teacher DeiT-Tiny (Phase 1),0.948,0.005,0.857,0.864,5.525,11.654
+Student MobileNetV3 (no KD),0.932,0.021,0.817,0.791,1.519,76.052
+Student MobileNetV3 (KD),0.937,0.014,0.872,0.864,1.519,75.999

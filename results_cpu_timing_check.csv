@@ -1,0 +1,5 @@
+model,threads,cpu_ms,onednn,torch,system
+deit_tiny,6,12.2,False,2.8.0,macOS-27.3-arm64-arm-64bit
+mobilenetv3_small,6,83.9,False,2.8.0,macOS-27.3-arm64-arm-64bit
+deit_tiny,1,16.4,False,2.8.0,macOS-27.3-arm64-arm-64bit
+mobilenetv3_small,1,13.8,False,2.8.0,macOS-27.3-arm64-arm-64bit

@@ -1,0 +1,13 @@
+seed,model,cka_teacher_no_kd,cka_teacher_kd,d_cka_teacher,cka_plain_vs_kd
+42,mobilenetv3_small,0.8,0.833,0.033,0.905
+42,shufflenet_v2_x1_0,0.78,0.797,0.016,0.873
+42,efficientnet_lite0,0.413,0.375,-0.038,0.891
+42,ghostnet_100,0.822,0.869,0.047,0.904
+0,mobilenetv3_small,0.775,0.787,0.012,0.93
+0,shufflenet_v2_x1_0,0.732,0.784,0.052,0.949
+0,efficientnet_lite0,0.403,0.338,-0.066,0.897
+0,ghostnet_100,0.758,0.856,0.098,0.926
+7,mobilenetv3_small,0.772,0.757,-0.015,0.955
+7,shufflenet_v2_x1_0,0.771,0.791,0.02,0.968
+7,efficientnet_lite0,0.461,0.419,-0.041,0.88
+7,ghostnet_100,0.827,0.88,0.053,0.942

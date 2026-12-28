@@ -1,0 +1,4 @@
+task,model,seed,n_train,n_train_tb,n_val,n_val_tb,best_val_auc,best_epoch,boot_se,ci_lo,ci_hi,minutes
+tb_vs_sick,deit_tiny,42,3600,600,1000,200,0.9974,14,0.0009,0.9953,0.9989,19.3
+tb_vs_health,deit_tiny,42,3600,600,1000,200,1.0,17,0.0,0.9998,1.0,18.5
+tb_vs_rest,deit_tiny,42,6600,600,1800,200,0.996,14,0.0014,0.9927,0.9983,34.1

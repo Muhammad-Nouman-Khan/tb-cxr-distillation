@@ -1,0 +1,7 @@
+condition,seed,model,n_train,n_val,n_test,val_auc,best_epoch,test_auc,test_f1,test_recall,minutes
+full,42,deit_tiny,560,120,120,0.9364,25,0.9497,0.8833,0.8983,31.1
+cropped,42,deit_tiny,560,120,120,0.9608,20,0.9397,0.864,0.9153,20.4
+full,0,deit_tiny,560,120,120,0.955,25,0.9442,0.8519,0.7797,30.9
+cropped,0,deit_tiny,560,120,120,0.9628,23,0.9258,0.8673,0.8305,20.2
+full,7,deit_tiny,560,120,120,0.9522,24,0.9442,0.8346,0.8983,31.7
+cropped,7,deit_tiny,560,120,120,0.9597,21,0.9561,0.9009,0.8475,21.2
